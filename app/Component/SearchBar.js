@@ -28,7 +28,7 @@ export default function SearchBar({ search, setSearch }) {
         placeholder-gray-400
         focus:outline-none
         focus:ring-2
-        focus:ring-blackS
+        focus:ring-black
         focus:border-black
         transition
         duration-200
